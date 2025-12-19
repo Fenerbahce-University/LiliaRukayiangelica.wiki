@@ -1,10 +1,19 @@
-project name:LARTermProject
-Project decription:
-•Create repository and add team members
-• Branch strategy: main, develop, feature/*
-• Create and manage GitHub Projects board
-• Create milestones and issues
-Technologies used: Ubuntu, Git, GitHub, Docker
-STudent one:creating repository, creating the project, adding collaborators
-student 2:created the docker hub account with school email,have one issue confirming docker hub account verification, created a feature branch and docs folder,created CI pipline plan file and docker ignore file and CIPALC holder
-student 3:created the project structure planning ,c++dependencies research with commit,issues,pull request.
+Week: 1 – Project report
+The System Programming Project got started off in its first week with several key preparations that our team made. The first step was creating our team and defining the specific roles for each member of our team. After that, we created a GitHub repository using the school’s official email address, inviting all our team members to join that repository. The next step was to implement the Branch Structure of Branches in a way that allows us to work with enhanced organization and cleanliness. This Branch Structure consists of the main and develop branches along with several feature branches. Any changes that come from a member of the team should be pulled and reviewed by another member to maintain the quality of the project and to ensure the best collaboration possible among all members.
+Our first step was to prepare our developers' environment by installing all the tools we would need for development (C++ compiler and libraries); CMake; Docker; GIT; PostgreSQL and related libraries in your specific environment (to help enforce a degree of standardization of the environment to reduce possible compatibility issues down the line). We created a GitHub project board as a means of task management and continued to monitor the progress of our project using "issues" to track planning, research, and set-up activities associated with the project. We used GitHub Issues to conduct technical discussions, to maintain clarity in our communication and create a record of what has been discussed.
+The entire week each member focused on doing what she was assigned to do by the project manager.
+
+student1
+The project manager was also responsible for organizing the repository, managing documentation and coordinating the team members. The responsibilities that were assigned to Docker/DevOps Engineer were to research what Docker had for requirements on this project as well as how to use the PostgreSQL container and continuous integration tools. In addition to these tasks, creating an account in Docker Hub per the project's requirements was another requirement.
+
+student2:
+During the first week, I focused on developing the planning phase of both Docker and continuous integration.
+First, I established a Docker Hub account that uses my official educational email address. This account will later be used in order to upload the Docker images of both PostgreSQL and the C++ application.
+Next, I created the Docker requirements document which describes the containers that will be implemented in the project, specifically the PostgreSQL database container and C++ application container. This document also explains the handling of Docker networking, volumes, environment variables, logging and data persistence as discussed in our laboratory sessions.
+Following this document, I began researching how to set up a basic continuous integration pipeline for this project. I prepared a CI pipeline plan outlining the timing of pipeline execution along with the steps involved in the pipeline such as building the C++ project and performing simple tests. I have also included a placeholder for the GitHub Actions workflow file for future implementation.
+All documentation files were uploaded to the repository via a feature branch followed by submission of a pull request into the develop branch. I raised GitHub issues related to Docker planning, continuous integration research and Docker Hub account creation.
+
+
+ student3
+As a C++ Developer, my responsibilities included planning how the C++ application would be structured, designing the folder structure by separating header files, source files and tests, to allow for code modularity and ease of maintenance. Also, I have built a basic Make configuration for managing the compilation and linking.
+At the end of this week, the first two phases of the Project were completed - phase one was the initial setup of the project repository and documenting the project layout, and phase two was creating documentation on how the application will interact with the database. In addition to documenting the project's current state, I also created a comprehensive list of scheduled phases to assist with future development. The initial project setup is complete, and during this time, I developed clear workflows for development to ensure continuity between the working versions. We have developed a comprehensive foundation for next week's phases (Docker container creation, integration with PostgreSQL Database via libpqxx, implementing C++, testing, and final presentation.
