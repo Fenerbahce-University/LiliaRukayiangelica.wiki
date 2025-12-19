@@ -1,0 +1,3 @@
+CI/CD encompasses a series of automated processes — from code development to production deployment — that enable frequent and reliable delivery of code changes to the production environment. It forms the backbone of DevOps, a shift in software development that emphasizes collaboration between development and operations teams to ultimately shorten the development lifecycle without compromising software quality.
+The goal of the CI pipeline is to automatically verify that the project builds and runs correctly after each code change.
+[CI pipline.docx](https://github.com/user-attachments/files/24260115/CI.pipline.docx)
