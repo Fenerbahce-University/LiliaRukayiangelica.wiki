@@ -6,4 +6,4 @@ In Week 4, the Docker and CI components of the project were finalized and valida
 student 3
 In  week 4, the Docker container was testing:
 The PostgreSQL container created by student 2 was tested using Docker compose.
-The container was successfully built and started.Database initialization was verified through container logs.A successful connection to the studentdb database was established.
+The container was successfully built and started.Database initialization was verified through container logs.A successful connection to the studentdb database was established using psql.
